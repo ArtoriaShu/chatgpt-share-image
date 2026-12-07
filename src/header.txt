@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         ChatGPT 分享长图 · 本地版
 // @namespace    local.chatgpt.share-image
-// @version      1.0.12
-// @description  单条回答一键复制图片，也可多选对话生成高清 PNG 长图；本地处理。
+// @version      1.1.1
+// @description  单条回答一键复制图片、多选对话长图与页面点选截图；自适应深浅色界面与 4 套分享风格，本地处理。
 // @match        https://chatgpt.com/*
 // @match        https://chat.openai.com/*
 // @run-at       document-idle

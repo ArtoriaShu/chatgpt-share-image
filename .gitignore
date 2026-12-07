@@ -1,6 +1,6 @@
 tests/output-*.png
 tests/output-*.html
-tests/preview-panel.png
+tests/preview-*.png
 tests/test-results.json
 .DS_Store
 node_modules/
